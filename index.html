@@ -204,6 +204,23 @@
   .prompt-box{margin-top:22px;background:var(--navy);color:#DDE3EF;border-radius:var(--radius);padding:20px 22px;font-family:"Lora",serif;font-style:italic;font-size:17px;line-height:1.55}
   .prompt-box small{display:block;font-family:"Archivo",sans-serif;font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-soft);margin-bottom:8px}
 
+  /* Coaching — Fervent Links */
+  .coaching{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-lg);padding:36px}
+  @media (max-width:640px){ .coaching{padding:24px} }
+  .coaching h3{font-size:clamp(23px,3vw,30px);margin:0 0 10px;max-width:22em}
+  .coaching>p{color:var(--ink-soft);max-width:44em;margin:0 0 18px}
+  .coaching .rating{font-weight:700;font-size:15px;margin:0 0 18px}
+  .coaching .rating span{color:var(--muted);font-weight:600}
+  .coach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+  @media (max-width:900px){ .coach-grid{grid-template-columns:1fr} }
+  .coach-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .coach-card b{display:block;font-family:"Lora",serif;font-size:17px;margin-bottom:4px}
+  .coach-card span{font-size:14px;color:var(--muted);line-height:1.5;display:block}
+  .coaching-note{font-size:13.5px;color:var(--muted);line-height:1.55;margin:0 0 18px;max-width:52em}
+  .coaching-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .coaching-actions .tiny{font-size:13.5px;color:var(--muted)}
+  .coaching-actions .tiny a{color:var(--ink);font-weight:700}
+
   /* Work with me */
   .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media (max-width:900px){ .work-grid{grid-template-columns:1fr} }
@@ -249,6 +266,7 @@
       <a href="#writing">Writing</a>
       <a href="#music">Music</a>
       <a href="#chiefxo">ChiefXO</a>
+      <a href="#coaching">Coaching</a>
       <a href="#work-with-me">Work with me</a>
       <a href="#contact" class="header-cta">Contact</a>
     </nav>
@@ -572,6 +590,33 @@
     </div>
   </section>
 
+  <!-- COACHING — FERVENT LINKS -->
+  <section id="coaching">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-rule"><i></i><span>Coaching</span></div>
+        <h2>I am best experienced, then read</h2>
+        <p>Coaching through Fervent Links — personal and professional development, in Singapore.</p>
+      </div>
+      <div class="coaching">
+        <h3>Fervent Links</h3>
+        <p>A passionate coach specialising in personal and professional development. Committed to helping you unlock your full potential, achieve your goals, and make clearer decisions — in work and in life.</p>
+        <p class="rating">★★★★★ 5.0 <span>· 8 Google reviews · Coaching center · Parc Emily, Singapore · Phone 9691 2000</span></p>
+        <div class="coach-grid">
+          <div class="coach-card"><b>Personal development</b><span>Clarity on what matters, what to stop doing, and what to do next — with a plan you can actually follow.</span></div>
+          <div class="coach-card"><b>Professional development</b><span>For finance leaders and professionals: judgement, pricing, runway, hiring, and the trade-offs behind the numbers.</span></div>
+          <div class="coach-card"><b>Decisions, five ways</b><span>The ChiefXO lens — finance, operations, people, product, and customer — before you commit.</span></div>
+        </div>
+        <p class="coaching-note">Fervent Links is a sole proprietorship registered in Singapore, UEN 53416982A, registered 15 July 2020. This is the coaching business — not the older, unrelated sole proprietorship of the same name, UEN 52883766D, listed in some directories as a jewellery wholesaler.</p>
+        <div class="coaching-actions">
+          <a class="btn btn-navy" href="#contact">Start with a conversation</a>
+          <a class="btn btn-ghost" href="https://sg.linkedin.com/company/fervent-links" target="_blank" rel="noopener">Fervent Links on LinkedIn ↗</a>
+          <span class="tiny">Also: <a href="https://tinynest.sg" target="_blank" rel="noopener">Tinynest ↗</a> — desk &amp; home office organisation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- WORK WITH ME -->
   <section id="work-with-me">
     <div class="wrap">
@@ -636,7 +681,7 @@
     </div>
     <nav aria-label="Footer">
       <a href="#about">About</a><a href="#workbooks">Workbooks</a><a href="#writing">Writing</a>
-      <a href="#music">Music</a><a href="#chiefxo">ChiefXO</a><a href="#contact">Contact</a>
+      <a href="#music">Music</a><a href="#chiefxo">ChiefXO</a><a href="#coaching">Coaching</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </footer>
