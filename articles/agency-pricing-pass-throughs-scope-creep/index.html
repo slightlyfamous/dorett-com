@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Agency pricing: how pass-through costs and scope creep eat your margin, and how to price for both. From Slightlyfamous Finance Lab." />
+<meta name="keywords" content="agency pricing, pass-through costs, scope creep, agency profit margin, project pricing, charge-out rate, client profitability, creative agency pricing template" />
+<link rel="canonical" href="https://www.dorett.com/articles/agency-pricing-pass-throughs-scope-creep/" />
+<link rel="icon" href="data:," />
+<title>Agency Pricing: How Pass-Through Costs and Scope Creep Eat Your Margin (and How to Price for Both) — Slightlyfamous Finance Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#FAF6EF; --paper-2:#F1E9D8; --card:#FFFDF8; --ink:#1F2A44; --ink-soft:#34405E;
+    --muted:#5D6579; --faint:#8A90A3; --brass:#A8741A; --brass-soft:#C99A3C; --line:#E3D9C3;
+    --navy:#1F2A44; --navy-ink:#F5EFE2; --good:#2F6B4F;
+    --radius:14px; --radius-lg:20px;
+    --shadow:0 10px 30px rgba(31,42,68,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#131A2B; --paper-2:#1A2338; --card:#1C2740; --ink:#F2ECDD; --ink-soft:#D8DDEA;
+      --muted:#A9B1C4; --faint:#7E879C; --brass:#D9A441; --brass-soft:#E3B95C; --line:#2C3854;
+      --navy:#0E1524; --navy-ink:#F5EFE2; --good:#7BC49A;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.serif{font-family:"Lora",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+  a{color:var(--brass);text-decoration-color:color-mix(in srgb,var(--brass) 45%,transparent);text-underline-offset:3px}
+  a:hover{text-decoration-color:var(--brass)}
+  img{max-width:100%;display:block}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  :focus-visible{outline:3px solid var(--brass-soft);outline-offset:2px;border-radius:4px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  .narrow{max-width:760px}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-in{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex-shrink:0}
+  .brand-mark{width:42px;height:42px;border-radius:10px;background:var(--navy);color:var(--navy-ink);display:grid;place-items:center;font-family:"Lora",serif;font-weight:700;font-size:19px;letter-spacing:.02em}
+  @media (prefers-color-scheme: dark){ .brand-mark{background:var(--brass);color:#1F2A44} }
+  .brand-text b{display:block;font-family:"Lora",serif;font-size:18px;line-height:1.1}
+  .brand-text>span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  nav.main{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+  nav.main a{color:var(--ink-soft);text-decoration:none;font-size:14.5px;font-weight:600;padding:9px 11px;border-radius:8px;min-height:36px;display:inline-flex;align-items:center}
+  nav.main a:hover{background:var(--paper-2);color:var(--ink)}
+  .header-cta{background:var(--navy);color:var(--navy-ink)!important}
+  .header-cta:hover{background:var(--ink-soft)!important;color:var(--navy-ink)!important}
+  @media (prefers-color-scheme: dark){ .header-cta{background:var(--brass);color:#1F2A44!important} }
+  .menu-btn{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;color:var(--ink);cursor:pointer;min-height:40px}
+  @media (max-width:860px){
+    nav.main{display:none;width:100%;flex-direction:column;padding:8px 0 12px}
+    nav.main.open{display:flex}
+    nav.main a{padding:11px 10px}
+    .menu-btn{display:block}
+    .header-in{flex-wrap:wrap}
+  }
+
+  /* Hero */
+  .hero{padding:56px 0 10px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr} .hero{padding-top:36px} }
+  .hero-eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 14px}
+  .hero h1{font-size:clamp(38px,5.4vw,58px);margin:0 0 18px;font-weight:600}
+  .hero h1 em{font-style:italic;color:var(--brass)}
+  .hero p.lede{font-size:19px;color:var(--ink-soft);margin:0 0 16px;max-width:34em}
+  .hero p.sub{color:var(--muted);margin:0 0 26px;max-width:36em}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-navy{background:var(--navy);color:var(--navy-ink)}
+  .btn-navy:hover{background:var(--ink-soft)}
+  @media (prefers-color-scheme: dark){ .btn-navy{background:var(--brass);color:#1F2A44} .btn-navy:hover{background:var(--brass-soft)} }
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+  .btn-brass{background:var(--brass);color:#FFF8EA}
+  .btn-brass:hover{background:var(--brass-soft);color:#1F2A44}
+  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  @media (max-width:640px){ .hero-stats{grid-template-columns:repeat(2,1fr)} }
+  .stat{padding:16px 14px 14px 0}
+  .stat b{display:block;font-family:"Lora",serif;font-size:27px;line-height:1;color:var(--ink)}
+  .stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:5px;font-weight:600;letter-spacing:.02em}
+  .hero-art{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .hero-art img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2.4}
+  .hero-caption{font-size:13px;color:var(--faint);margin-top:10px;text-align:right;font-style:italic;font-family:"Lora",serif}
+
+  section{padding:64px 0 8px}
+  .sec-head{max-width:720px;margin-bottom:30px}
+  .sec-head h2{font-size:clamp(28px,3.6vw,38px);margin:0 0 10px}
+  .sec-head p{color:var(--muted);margin:0;font-size:17px}
+  .sec-rule{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .sec-rule i{display:block;width:44px;height:2px;background:var(--brass)}
+  .sec-rule span{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+
+  /* About / timeline */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media (max-width:900px){ .about-grid{grid-template-columns:1fr} }
+  .about-copy p{margin:0 0 16px;color:var(--ink-soft)}
+  .about-copy p:first-child{font-size:18px}
+  .creds{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px 26px;box-shadow:var(--shadow)}
+  .creds h3{margin:0 0 14px;font-size:19px}
+  .creds ul{margin:0;padding:0;list-style:none}
+  .creds li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink-soft)}
+  .creds li:last-child{border-bottom:0}
+  .creds li b{color:var(--ink)}
+  .timeline{margin-top:8px}
+  .tl-row{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .tl-row:last-child{border-bottom:0}
+  @media (max-width:560px){ .tl-row{grid-template-columns:1fr;gap:2px} }
+  .tl-when{font-size:13.5px;font-weight:700;color:var(--brass);letter-spacing:.02em;padding-top:3px}
+  .tl-role b{display:block;font-size:16.5px}
+  .tl-role span{color:var(--muted);font-size:14.5px}
+
+  /* Pillars */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:900px){ .pillars{grid-template-columns:1fr} }
+  .pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow)}
+  .pillar .num{font-family:"Lora",serif;font-style:italic;font-size:15px;color:var(--brass);display:block;margin-bottom:10px}
+  .pillar h3{margin:0 0 9px;font-size:20px}
+  .pillar p{margin:0;color:var(--muted);font-size:15.5px}
+  .pillar a{font-weight:700;font-size:14.5px;display:inline-block;margin-top:12px}
+
+  /* Bundle + products */
+  .bundle{background:var(--navy);color:var(--navy-ink);border-radius:var(--radius-lg);padding:34px;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;margin-bottom:34px}
+  @media (max-width:820px){ .bundle{grid-template-columns:1fr;padding:26px} }
+  .bundle .tag{display:inline-block;background:var(--brass);color:#FFF8EA;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin-bottom:14px}
+  .bundle h3{font-size:clamp(24px,3vw,32px);margin:0 0 12px;color:#FFFDF6}
+  .bundle p{margin:0 0 10px;color:#CBD2E2;font-size:16px;max-width:36em}
+  .bundle ul{margin:12px 0 0;padding:0;list-style:none;color:#E7E2D2;font-size:15px}
+  .bundle li{padding:4px 0 4px 24px;position:relative}
+  .bundle li::before{content:"—";position:absolute;left:0;color:var(--brass-soft)}
+  .bundle-price{text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px}
+  .bundle-price .now{font-family:"Lora",serif;font-size:46px;line-height:1;color:#FFFDF6}
+  .bundle-price .was{color:#9AA4BC;text-decoration:line-through;font-size:17px;margin-left:8px}
+  .bundle-price p{font-size:13.5px;color:#B9C0D2;margin:10px 0 18px}
+  .bundle-price .btn{width:100%;justify-content:center}
+  .fineprint{font-size:12.5px!important;color:#8E97AC!important;margin-top:12px!important}
+
+  .shop-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+  .shop-tools input[type="search"]{flex:1 1 240px;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;min-height:46px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 22px}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;min-height:38px}
+  .chip:hover{border-color:var(--brass)}
+  .chip[aria-pressed="true"]{background:var(--navy);color:var(--navy-ink);border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){ .chip[aria-pressed="true"]{background:var(--brass);color:#1F2A44;border-color:var(--brass)} }
+  .shop-count{font-size:14px;color:var(--muted);margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:980px){ .grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:620px){ .grid{grid-template-columns:1fr} }
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+  .card .cat{font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--brass);margin-bottom:9px}
+  .card h3{font-size:19px;margin:0 0 8px;line-height:1.3}
+  .card p{margin:0 0 16px;color:var(--muted);font-size:14.8px;flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:15px}
+  .price{font-family:"Lora",serif;font-size:22px;font-weight:700}
+  .price small{display:block;font-family:"Archivo",sans-serif;font-size:11px;font-weight:600;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+  .buy{display:inline-flex;align-items:center;min-height:42px;padding:9px 17px;border-radius:9px;background:var(--navy);color:var(--navy-ink);text-decoration:none;font-weight:700;font-size:14.5px}
+  .buy:hover{background:var(--brass);color:#FFF8EA}
+  @media (prefers-color-scheme: dark){ .buy{background:var(--brass);color:#1F2A44} .buy:hover{background:var(--brass-soft)} }
+  .empty{display:none;border:1px dashed var(--line);border-radius:var(--radius-lg);padding:34px;text-align:center;color:var(--muted)}
+  .shop-note{margin-top:22px;font-size:14px;color:var(--muted);background:var(--paper-2);border-radius:var(--radius);padding:16px 18px}
+
+  /* Writing / music split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:900px){ .split{grid-template-columns:1fr} }
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .panel-body{padding:26px}
+  .panel h3{font-size:24px;margin:0 0 10px}
+  .panel p{color:var(--muted);margin:0 0 14px;font-size:15.8px}
+  .panel img.art{width:100%;aspect-ratio:16/8.2;object-fit:cover;border-bottom:1px solid var(--line)}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+  .tagrow span{border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;color:var(--ink-soft);background:var(--paper)}
+  .featured-post{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+  .featured-post small{display:block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+  .featured-post a{font-family:"Lora",serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.35;display:block}
+  .featured-post a:hover{color:var(--brass)}
+  .tracks{list-style:none;margin:6px 0 18px;padding:0}
+  .tracks li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .tracks li:last-child{border-bottom:0}
+  .tracks b{font-weight:600}
+  .tracks span{color:var(--faint);font-size:13.5px;white-space:nowrap}
+  .linkrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+  .linkrow a{display:inline-flex;align-items:center;min-height:42px;padding:9px 16px;border-radius:9px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14.5px;background:var(--paper)}
+  .linkrow a:hover{border-color:var(--brass);color:var(--brass)}
+  .linkrow a.primary{background:var(--navy);color:var(--navy-ink);border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){ .linkrow a.primary{background:var(--brass);color:#1F2A44;border-color:var(--brass)} }
+
+  /* ChiefXO */
+  .chiefxo{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-lg);padding:36px}
+  @media (max-width:640px){ .chiefxo{padding:24px} }
+  .chiefxo h3{font-size:clamp(23px,3vw,30px);margin:0 0 12px;max-width:22em}
+  .chiefxo>p{color:var(--ink-soft);max-width:44em;margin:0 0 22px}
+  .lenses{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  @media (max-width:980px){ .lenses{grid-template-columns:repeat(3,1fr)} }
+  @media (max-width:560px){ .lenses{grid-template-columns:repeat(2,1fr)} }
+  .lens{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .lens b{display:block;font-family:"Lora",serif;font-size:17px;margin-bottom:4px}
+  .lens span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block}
+  .prompt-box{margin-top:22px;background:var(--navy);color:#DDE3EF;border-radius:var(--radius);padding:20px 22px;font-family:"Lora",serif;font-style:italic;font-size:17px;line-height:1.55}
+  .prompt-box small{display:block;font-family:"Archivo",sans-serif;font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-soft);margin-bottom:8px}
+
+  /* Coaching — Fervent Links */
+  .coaching{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-lg);padding:36px}
+  @media (max-width:640px){ .coaching{padding:24px} }
+  .coaching h3{font-size:clamp(23px,3vw,30px);margin:0 0 10px;max-width:22em}
+  .coaching>p{color:var(--ink-soft);max-width:44em;margin:0 0 18px}
+  .coaching .rating{font-weight:700;font-size:15px;margin:0 0 18px}
+  .coaching .rating span{color:var(--muted);font-weight:600}
+  .coach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+  @media (max-width:900px){ .coach-grid{grid-template-columns:1fr} }
+  .coach-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .coach-card b{display:block;font-family:"Lora",serif;font-size:17px;margin-bottom:4px}
+  .coach-card span{font-size:14px;color:var(--muted);line-height:1.5;display:block}
+  .coaching-note{font-size:13.5px;color:var(--muted);line-height:1.55;margin:0 0 18px;max-width:52em}
+  .coaching-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .coaching-actions .tiny{font-size:13.5px;color:var(--muted)}
+  .coaching-actions .tiny a{color:var(--ink);font-weight:700}
+
+  /* Work with me */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:900px){ .work-grid{grid-template-columns:1fr} }
+  .work-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .work-card h3{font-size:20px;margin:0 0 8px}
+  .work-card .amount{font-family:"Lora",serif;font-size:30px;margin:2px 0 10px}
+  .work-card .amount small{font-size:14px;color:var(--muted);font-family:"Archivo",sans-serif}
+  .work-card p{color:var(--muted);font-size:15.3px;margin:0 0 18px;flex:1}
+  .work-card a.btn{justify-content:center}
+
+  /* Contact + footer */
+  .contact-band{background:var(--navy);color:var(--navy-ink);border-radius:var(--radius-lg);padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  @media (max-width:820px){ .contact-band{grid-template-columns:1fr;padding:26px} }
+  .contact-band h2{color:#FFFDF6;font-size:clamp(26px,3.4vw,34px);margin:0 0 12px}
+  .contact-band p{color:#C3CBDC;margin:0 0 14px;max-width:32em}
+  .contact-list{list-style:none;margin:0;padding:0}
+  .contact-list li{border-bottom:1px solid rgba(255,255,255,.14)}
+  .contact-list li:last-child{border-bottom:0}
+  .contact-list a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 2px;color:#F0EADB;text-decoration:none;min-height:48px}
+  .contact-list a:hover{color:var(--brass-soft)}
+  .contact-list b{font-size:15.5px}
+  .contact-list span{font-size:13px;color:#9AA4BC;text-align:right}
+  footer{padding:44px 0 54px;margin-top:64px;border-top:1px solid var(--line)}
+  .foot-in{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+  footer p{color:var(--faint);font-size:13.5px;margin:4px 0 0;max-width:44em}
+  footer nav{display:flex;gap:16px;flex-wrap:wrap}
+  footer nav a{color:var(--muted);font-size:14px;font-weight:600;text-decoration:none;padding:6px 2px;min-height:32px;display:inline-flex;align-items:center}
+  footer nav a:hover{color:var(--brass)}
+</style>
+<style>
+  /* Article page */
+  .article{max-width:760px;margin:0 auto;padding:56px 22px 20px}
+  .article .eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 14px}
+  .article h1{font-size:clamp(30px,4.2vw,44px);margin:0 0 12px}
+  .article .standfirst{font-size:19px;color:var(--ink-soft);margin:0 0 26px}
+  .article h2{font-size:clamp(23px,3vw,29px);margin:38px 0 12px}
+  .article p{color:var(--ink-soft);margin:0 0 16px;font-size:17px}
+  .article ul{color:var(--ink-soft);margin:0 0 18px;padding-left:22px;font-size:17px}
+  .article li{margin-bottom:12px}
+  .article li b{color:var(--ink)}
+  .article .cta{background:var(--navy);color:var(--navy-ink);border-radius:var(--radius-lg);padding:28px;margin:36px 0}
+  .article .cta h3{color:#FFFDF6;margin:0 0 10px;font-size:22px}
+  .article .cta p{color:#CBD2E2;margin:0 0 18px}
+  .article .brandline{text-align:center;color:var(--muted);font-size:14.5px;margin:30px 0 0}
+  .crumb{font-size:14px;color:var(--muted);margin:0 0 22px}
+  .crumb a{font-weight:700}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="https://www.dorett.com/" aria-label="Slightlyfamous Finance Lab — home">
+      <span class="brand-mark" aria-hidden="true">SF</span>
+      <span class="brand-text"><b>Slightlyfamous Finance Lab</b><span>CFO thinking. Practical tools.</span></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="https://www.dorett.com/#workbooks">Workbooks</a>
+      <a href="https://www.dorett.com/#writing">Writing</a>
+      <a class="header-cta" href="https://slightlyfamous.gumroad.com" target="_blank" rel="noopener">Gumroad store ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="article">
+    <p class="crumb"><a href="https://www.dorett.com/#writing">← Writing</a> · Slightlyfamous Finance Lab</p>
+    <p class="eyebrow">Agency pricing</p>
+    <h1>Agency Pricing: How Pass-Through Costs and Scope Creep Eat Your Margin (and How to Price for Both)</h1>
+    <p class="standfirst">A full timesheet does not mean healthy margins. Here is where the money goes, and how to price so you keep it.</p>
+
+    <h2>The busy agency that isn&rsquo;t making money</h2>
+    <p>A full timesheet does not necessarily mean healthy margins. A large client does not necessarily mean a profitable client. And a competitive rate card does not necessarily mean sustainable pricing. These are three of the most common mistakes in agency finance, and they share one root cause: the price was set before the true cost of delivering the work was understood.</p>
+    <p>Consider a fictional example. A small studio wins a brand campaign for a fee of $60,000. The team is busy for six weeks. The client is happy. At the end of the project, the studio&rsquo;s owner checks the numbers and finds the project made almost nothing. Where did the money go? Usually to the same three places: pass-through costs buried inside the fee, scope that grew without a price change, and hours that were never billed.</p>
+
+    <h2>What pass-through costs really are</h2>
+    <p>Pass-through costs are costs the agency pays on the client&rsquo;s behalf and recharges: media, production, printing, photography, talent, stock imagery, software licences bought for a specific job, courier and travel. They pass through the agency to the client. They are not agency income, and they are not margin.</p>
+    <p>The mistake is treating them as if they were. When pass-throughs sit inside a single project fee with no separate line, three things go wrong. First, the agency&rsquo;s revenue looks bigger than it is, which flatters every report built on it. Second, the margin on the project looks bigger than it is, because the fee includes money that was never the agency&rsquo;s to keep. Third, when a pass-through cost rises &mdash; media rates go up, a shoot runs over, a licence costs more than quoted &mdash; the extra cost comes straight out of the agency&rsquo;s margin, and nobody notices until the project is finished.</p>
+    <p>The fix is simple and non-negotiable: separate pass-throughs from agency income on every quote, every invoice and every profitability report. Quote the agency fee for the agency&rsquo;s own work. List pass-throughs as a separate, rechargeable line, ideally at cost plus a disclosed handling margin if that is the commercial agreement. Then judge the project on the agency fee alone. A project with $60,000 in fees and $40,000 in pass-throughs is a $60,000 project, not a $100,000 one, and its margin should be calculated on the $60,000.</p>
+
+    <h2>Scope creep: the quiet margin killer</h2>
+    <p>Scope creep rarely arrives as a formal change request. It arrives as a sentence in a meeting: &ldquo;while you&rsquo;re at it, could you also do a version for social?&rdquo; Or an email: &ldquo;just one more round of amends.&rdquo; Each addition is small. Together, they can double the hours on a project that was priced for half the work.</p>
+    <p>The defence against scope creep is not saying no to clients. It is having a scope that is written down, priced line by line, before the work starts. A scope and quote builder does exactly that: every deliverable is listed with its hours and its rate, and the total is the sum of the lines. When the client asks for something extra, the answer is not a difficult conversation about money. It is a simple one about the list: this is an additional deliverable, here are the hours, here is the price. Most clients accept that without argument, because it is fair and it was agreed in advance.</p>
+    <p>Two related disciplines help. First, set a revision limit in the quote &mdash; two rounds of amends included, further rounds charged &mdash; and enforce it. Second, track actual hours against budgeted hours while the project is running, not after it ends. A project that is 20% over budget at the halfway point can still be recovered. A project discovered to be 20% over budget at the end cannot.</p>
+
+    <h2>Working out what a project really costs</h2>
+    <p>Before quoting, five questions are worth asking on every project:</p>
+    <ul>
+      <li><b>What is the true cost of delivering the work?</b> Start with the people: salary plus on-costs, divided by available hours, adjusted for utilisation, plus an overhead loading. That gives a cost per billable hour per role. Multiply by the hours each role will spend, and add direct costs. That is the floor. Quote below it and the project loses money from day one.</li>
+      <li><b>What utilisation rate are you assuming?</b> Nobody bills 100% of their available hours. Meetings, administration, business development and leave all take time. If your charge-out rate assumes 80% utilisation and the team actually achieves 60%, every project is underpriced by the difference. Be honest about utilisation, role by role.</li>
+      <li><b>Have you accounted for scope creep?</b> Either build a contingency into the price &mdash; stated openly as a defined allowance &mdash; or price the scope line by line and charge for additions. Never do both silently, and never do neither.</li>
+      <li><b>Are you confusing pass-through costs with agency income?</b> Separate them, as above. Judge margin on agency income only.</li>
+      <li><b>What contribution margin will the project actually deliver?</b> After direct costs and time cost, what is left? A simple test: a project should clear at least 20&ndash;30% contribution margin on agency income after time cost. Below that, it is worth asking whether the project is worth taking, or whether the price needs to move.</li>
+    </ul>
+
+    <h2>A practical way to quote</h2>
+    <p>A workable quoting process for a small agency has four steps. First, build charge-out rates per role from cost, overhead and target margin, and review them once a year. Second, price each project from those rates, deliverable by deliverable, with pass-throughs listed separately. Third, compare the result with the client&rsquo;s budget before sending the quote &mdash; if the gap is large, change the scope, not the maths. Fourth, track the project as it runs: hours against budget, margin against forecast, and any scope change priced and agreed the same day.</p>
+    <p>None of this requires complicated systems. It requires a spreadsheet that does the arithmetic, a written scope, and the discipline to check the numbers before the quote goes out rather than after the project ends.</p>
+
+    <h2>What this means for your next quote</h2>
+    <p>The next time you quote a project, pause before sending the number. Check that the rate covers the true cost of the people doing the work. Check that pass-throughs are separated from your fee. Check that the scope is written down and priced line by line. And check the contribution margin the project will actually deliver. If any of those checks fails, fix the quote. A price agreed on wrong numbers is a loss agreed in advance &mdash; and no amount of busy work afterwards will turn it into a profit.</p>
+
+    <div class="cta">
+      <h3>Price it with the workbook</h3>
+      <p>The Agency Pricing Playbook is an Excel workbook that does the calculations described in this article: charge-out rates from cost, project pricing with pass-throughs separated, a scope and quote builder, retainer versus project comparison, and client profitability. USD 29, one workbook. https://slightlyfamous.gumroad.com/l/yxtqms</p>
+      <a class="btn btn-brass" href="https://slightlyfamous.gumroad.com/l/yxtqms" target="_blank" rel="noopener">Get the Agency Pricing Playbook — USD 29 ↗</a>
+    </div>
+
+    <p class="brandline">Slightlyfamous Finance Lab — CFO thinking. Practical tools.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="https://www.dorett.com/" style="margin-bottom:6px">
+        <span class="brand-mark" aria-hidden="true">SF</span>
+        <span class="brand-text"><b>Slightlyfamous Finance Lab</b><span>CFO thinking. Practical tools.</span></span>
+      </a>
+      <p>Finance workbooks sold via Gumroad; prices in USD unless marked SGD.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://www.dorett.com/#workbooks">Workbooks</a><a href="https://www.dorett.com/#writing">Writing</a>
+      <a href="https://slightlyfamous.gumroad.com" target="_blank" rel="noopener">Gumroad store ↗</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
